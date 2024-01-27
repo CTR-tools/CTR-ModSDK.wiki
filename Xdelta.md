@@ -1,6 +1,6 @@
 ## What's xdelta?
 All mods in this repo are distributed in xdelta format. 
-https://ru.wikipedia.org/wiki/Xdelta
+https://wikipedia.org/wiki/Xdelta
 
 Xdelta patches only contain the difference between the original file and a modded one, thus for successful patching you are required to obtain:
 * Original ISO file (which one exactly should be noted in the mod description)
