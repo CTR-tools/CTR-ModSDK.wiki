@@ -11,6 +11,7 @@ Important: You cannot combine different xdelta patches, pretty much like you can
 
 ## Recommended patchers
 * Web - https://kotcrab.github.io/xdelta-wasm/
+* Web - https://www.romhacking.net/patch/
 * Desktop - https://www.romhacking.net/utilities/598/
 
 ## Patching process
