@@ -1,3 +1,3 @@
 Welcome to the CTR-ModSDK wiki!
 
-* [[Xdelta]]
+* [[Xdelta]] - learn about Xdelta patch format, used for mod releases
