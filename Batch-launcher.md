@@ -17,7 +17,7 @@ rem	-- your online name
 
 
 rem	-- launching duck
-	start %duckexe% %onlineiso%
+	start "emu" %duckexe% %onlineiso%
 
 rem	-- launching client
 	echo %netname% | %clientexe%
