@@ -1,4 +1,4 @@
-Here's a simple batch file to automate online stuff a bit. Intended to be used for public official lobbies only (private lobbies require IP input and it glitches out). Please be aware it doesn't detect any running instances, so make sure to close both duckstation and onlinectr client.
+Here's a simple batch file to automate online stuff a bit. Intended to be used for public official lobbies only (private lobbies require IP input and it glitches out with this script). Please be aware it doesn't detect any running instances, so make sure to close both duckstation and onlinectr client.
 
 Modify the lines with ```set```, providing absolute paths to your applications and iso.
 
