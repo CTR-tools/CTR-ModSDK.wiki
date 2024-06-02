@@ -31,6 +31,7 @@ Finally, you're ready to launch the game:
 
 ![image](https://github.com/CTR-tools/CTR-ModSDK/assets/13422696/c1b6b284-35e6-4f55-bf69-63b83e8ad2e2)
 If connected successfully, your screen should look like this:
+
 ![patched 2024-06-02-11-24-37](https://github.com/CTR-tools/CTR-ModSDK/assets/13422696/72e353a8-5a9d-4b1e-aee5-abb03f9e8e44)
 
 * Select server (EUR, USA, MEX, BRZ, AUS)
