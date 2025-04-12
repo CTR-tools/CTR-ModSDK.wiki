@@ -1,5 +1,5 @@
 ## What's xdelta?
-All mods in this repo are distributed in xdelta format. 
+All mods in this repo are distributed in ```xdelta``` format. 
 https://wikipedia.org/wiki/Xdelta
 
 Xdelta patches only contain the difference between the original file and a modded one, thus for successful patching you are required to obtain:
