@@ -7,11 +7,12 @@ Xdelta patches only contain the difference between the original file and a modde
 * xdelta patch file
 * xdelta patching utility (desktop or web based)
 
-Important: You cannot combine different xdelta patches, pretty much like you cannot combine different exe files to obtain some new game. The mods must be combined in the source code (if it's even possible), then a new xdelta file must be generated.
+Important: You cannot combine different xdelta patches, pretty much like you cannot combine different exe files to obtain some new game. The mods must be combined in the source code (if it's even possible) and recompiled, then a new xdelta file must be generated.
 
 ## Recommended patchers
-* Web - https://kotcrab.github.io/xdelta-wasm/
+* Web - https://www.online-ctr.com/patcher/
 * Web - https://www.romhacking.net/patch/
+* Web - https://kotcrab.github.io/xdelta-wasm/
 * Desktop - https://www.romhacking.net/utilities/598/
 
 ## Patching process
@@ -24,7 +25,7 @@ Make sure to backup the original ISO file, so you don't lose your game copy in t
 
 ## Troubleshooting
 If your modded ISO doesn't launch:
-* Make sure you are using proper ISO image (if the patch is for NTSC-U version, your source ISO must be this:
+* Make sure you are using proper ISO image (if the patch was created for the NTSC-U version, your source ISO must be this:
 http://redump.org/disc/2397/)
 * make sure the original game works fine first
 * switch to DuckStation
